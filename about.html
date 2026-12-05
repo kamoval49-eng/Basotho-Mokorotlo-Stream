@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Basotho Mokorotlo Stream: stream Basotho and African films. Student project demo.">
+    <title>About and help | Basotho Mokorotlo Stream</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap"
+     rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+    <a class="visually-hidden-focusable skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.svg" width="38" height="38" alt="">
+                    <span><span class="d-none d-sm-inline">Basotho </span>Mokorotlo Stream</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mainNav" aria-controls="mainNav"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="browser.html">Browse</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mylist.html">My List</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="signin.html">Sign In</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="container py-4">
+        <h1 class="page-title">About Basotho Mokorotlo Stream</h1>
+
+        <section class="row g-4 mb-4" aria-labelledby="conceptTitle">
+            <div class="col-12 col-lg-9">
+                <h2 id="conceptTitle" class="section-title">Our idea</h2>
+                <p>Basotho Mokorotlo Stream is a streaming platform for stories from Lesotho and the rest of Africa.
+                     It is named after the mokorotlo, the traditional Basotho hat, which is a symbol of the nation.</p>
+                <p>Viewers can browse a catalogue of films and documentaries, search by title or description, 
+                    filter by genre and year, watch trailers and keep a personal list of titles to watch later.</p>
+                <p class="mb-0"><strong>Who it is for:</strong> 
+                    students and young adults in Lesotho and the region who want local and African content in one place.</p>
+            </div>
+        </section>
+
+        <section class="mb-4" aria-labelledby="faqTitle">
+            <h2 id="faqTitle" class="section-title">Frequently asked questions</h2>
+            <div class="accordion" id="faq">
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" 
+                        data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">How do I save a title to My List?</button></h3>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                        <div class="accordion-body">Press the &ldquo;+ My List&rdquo; button on any title. 
+                            Press it again to remove the title. 
+                            Your list is stored in this browser and is still there after you refresh.</div>
+                        </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                        data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Why did my list disappear on another device?</button></h3>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                        <div class="accordion-body">The list uses localStorage, which belongs to one browser on one device. 
+                            There is no real account behind it.</div>
+                        </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                        data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">Are these real films?</button></h3>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                        <div class="accordion-body">Some entries are sample listings and some refer to existing films. 
+                            Descriptions are for demonstration; video links may open a sample clip or a third-party YouTube page rather than a full movie.</div>
+                        </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                        data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Does sign up create a real account?</button></h3>
+                    <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faq">
+                        <div class="accordion-body">No. The sign-in and sign-up forms are demonstrations. 
+                            Nothing is stored or sent.</div>
+                        </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row g-4 mb-4" aria-labelledby="contactTitle">
+            <div class="col-12 col-lg-7">
+                <h2 id="contactTitle" class="section-title">Contact and help</h2>
+                <form id="contactForm" class="needs-validation" novalidate>
+                    <div class="mb-3">
+                        <label for="ctName" class="form-label">Your name</label>
+                        <input type="text" class="form-control" id="ctName" required minlength="2">
+                        <div class="invalid-feedback">Enter your name.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="ctEmail" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="ctEmail" required>
+                        <div class="invalid-feedback">Enter a valid email address.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="ctMessage" class="form-label">Message</label>
+                        <textarea class="form-control" id="ctMessage" rows="4" required minlength="10"></textarea>
+                        <div class="invalid-feedback">Write at least 10 characters.</div>
+                    </div>
+                    <button type="submit" class="btn btn-accent">Send message (demo)</button>
+                    <div id="contactMessage" class="mt-3" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+
+        <section id="credits" aria-labelledby="creditsTitle">
+            <h2 id="creditsTitle" class="section-title">Credits and attributions</h2>
+            <ul>
+                <li>Sample video: the <a href="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                    target="_blank" rel="noopener">MDN demonstration clip</a> is used for demo entries; it is not the film's actual trailer.</li>
+                <li>Other trailer references link to YouTube videos or search pages. Videos remain hosted by their respective publishers.</li>
+                <li>Layout components: <a href="https://getbootstrap.com/" target="_blank" rel="noopener">Bootstrap 5.3</a> (MIT licence).</li>
+                <li>Fonts: Alegreya and Nunito Sans from Google Fonts (SIL Open Font Licence).</li>
+                <li>Poster images: original or licensed assets supplied with the project; retain source and licence details in the submitted project documentation.</li>
+                <li>Learning references: <a href="https://www.w3schools.com/" target="_blank" rel="noopener">W3Schools</a>.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Basotho Mokorotlo Stream
+                <span aria-hidden="true">&middot;</span>
+                <a href="about.html#credits">Credits and attributions</a></p>
+        </div>
+    </footer>
+
+    <div id="messageBox" class="message-box" aria-live="polite"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
